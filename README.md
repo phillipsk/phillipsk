@@ -43,12 +43,8 @@
 
 ---
 
-### Stack & Activity
+### Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=kotlin,swift,androidstudio,js,nodejs,py,php,gcp,firebase,docker,git,githubactions" alt="Tech stack icons" />
 </p>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=phillipsk&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-</div>
