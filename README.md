@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/phillipsk">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Kevin+Phillips+%F0%9F%91%8B;Kotlin+Multiplatform+%C2%B7+AI+Agent+Harnesses+%C2%B7+Cloud+Run;Explore+interactive+architecture+%26+mobile+builds+below" alt="Animated intro banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=800&height=46&lines=Hi%2C+I'm+Kevin+Phillips+%F0%9F%91%8B;Kotlin+Multiplatform+%C2%B7+AI+Agent+Harnesses+%C2%B7+Cloud+Run;Explore+interactive+architecture+%26+mobile+builds+below" alt="Animated intro banner" />
 </a>
 
 [![BibleBible](https://img.shields.io/badge/Flagship_App-BibleBible_KMP-2563eb?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/phillipsk/BibleBible)
